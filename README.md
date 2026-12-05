@@ -71,10 +71,10 @@ This repository is released for academic research. The license information will 
 MDL-GBTRSC is part of an ongoing line of research on MDL-based granular-ball learning.
 
 1. **MDL-GBG: A Non-parametric and Interpretable Granular-Ball Generation Method for Clustering**  
-   Zeqiang Xian, Caihui Liu, Yong Zhang, Wenjing Qiu, Duoqian Miao, Witold Pedrycz  
-   <https://doi.org/10.48550/arXiv.2605.08759>
+   Zeqiang Xian, Caihui Liu, Yong Zhang, Wenjing Qiu, Duoqian Miao, Witold Pedrycz 
+   <https://doi.org/10.1016/j.patcog.2026.115430>
 
-2. **A Boundary-Aware Non-parametric Granular-Ball Classifier Based on Minimum Description Length**  
+3. **A Boundary-Aware Non-parametric Granular-Ball Classifier Based on Minimum Description Length**  
    Zeqiang Xian, Caihui Liu, Yong Zhang, Wenjing Qiu, Duoqian Miao, Witold Pedrycz  
    <https://doi.org/10.48550/arXiv.2605.11406>
 

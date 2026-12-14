@@ -39,5 +39,3 @@ python Benchmark/run_supplementary.py
 The benchmark uses 18 real and 20 synthetic datasets. All observations participate in clustering; explicitly labeled noise is excluded when determining the reference cluster count and evaluating the main ARI and NMI results. Supplementary comparisons use their paired full-model results. Runtime and numerical results may vary across environments.
 
 The recorded supplementary environment uses Python 3.12.9, NumPy 1.26.1, SciPy 1.15.3 and scikit-learn 1.7.2. Exact versions for every dependency are unavailable.
-
-See `THIRD_PARTY.md` for third-party source information.

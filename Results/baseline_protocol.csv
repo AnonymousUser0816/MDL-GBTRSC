@@ -1,0 +1,11 @@
+method,family,stochastic,runs,settings
+MDL-GBTRSC,proposed granular-ball regularized spectral clustering,False,1,seed-free deterministic; K only at final graph selection/partitioning
+STSC-FK,self-tuning spectral clustering,False,1,fixed-K self-tuning affinity; deterministic ClusterQR protocol
+N-DSC,adaptive-affinity spectral clustering,False,1,lambda=1.0 for main table; no label-based parameter selection
+FastSC,scalable spectral clustering,True,20,symmetric unweighted 10-NN graph; seeds 0..19
+SC-kNN,nearest-neighbor spectral clustering,True,20,k=10; discretize assignment; seeds 0..19
+SC-RBF,RBF spectral clustering,True,20,gamma=1.0; seeds 0..19
+GBCT,granular-ball clustering for complex/nonconvex structure,True,20,supplied source; minimum_ball=2; percent_avg=0.2; original KMeans seeds 0/1/5 externalized as trial seed offsets
+MDMSC,density/manifold clustering with MDL-related model selection,True,20,k=4; lambda_ratio=1.5; belta=16; KMeans seed varied 0..19
+GBSC,granular-ball spectral clustering,True,20,deta=0.1; seeds 0..19
+GMM-SC,granular mixture-model spectral clustering,True,20,tau=0.8; M=250; s=15; seeds 0..19

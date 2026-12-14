@@ -1,0 +1,7 @@
+﻿suite,metric,datasets_complete,methods,friedman_statistic,friedman_p,nemenyi_alpha,nemenyi_q_alpha,critical_difference,complete_datasets
+Real,ARI,17,10,63.21176470588239,3.209743510385553e-10,0.05,3.163683577053373,3.285407897391748,BTissue;Banknote;Bean;Digits;Glass;Iris;Isolet;Landsat;Libras;PageBlocks;PenDigits;Rice;Seeds;Segment;Thyroid;WDBC;Wine
+Real,ACC,17,10,57.33845055337379,4.352792962007042e-09,0.05,3.163683577053373,3.285407897391748,BTissue;Banknote;Bean;Digits;Glass;Iris;Isolet;Landsat;Libras;PageBlocks;PenDigits;Rice;Seeds;Segment;Thyroid;WDBC;Wine
+Real,NMI,17,10,70.36042780748664,1.2939622879507799e-11,0.05,3.163683577053373,3.285407897391748,BTissue;Banknote;Bean;Digits;Glass;Iris;Isolet;Landsat;Libras;PageBlocks;PenDigits;Rice;Seeds;Segment;Thyroid;WDBC;Wine
+Synthetic,ARI,20,10,83.03682719546747,4.020057195542915e-14,0.05,3.163683577053373,3.028996417034437,3-spiral;A;N;aggregation;banana;blobs;chainlink;cluto-t8-8k;complex8;cure-t2-4k;db2;diamond9;fourty;jain;target;wingnut;zelnik1;zelnik2;zelnik4;zelnik6
+Synthetic,ACC,20,10,72.21819899244343,5.584312677408975e-12,0.05,3.163683577053373,3.028996417034437,3-spiral;A;N;aggregation;banana;blobs;chainlink;cluto-t8-8k;complex8;cure-t2-4k;db2;diamond9;fourty;jain;target;wingnut;zelnik1;zelnik2;zelnik4;zelnik6
+Synthetic,NMI,20,10,85.51274787535415,1.2887161908336957e-14,0.05,3.163683577053373,3.028996417034437,3-spiral;A;N;aggregation;banana;blobs;chainlink;cluto-t8-8k;complex8;cure-t2-4k;db2;diamond9;fourty;jain;target;wingnut;zelnik1;zelnik2;zelnik4;zelnik6

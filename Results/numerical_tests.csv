@@ -1,0 +1,6 @@
+case,n_samples,n_features,K,machine_epsilon,positive_floor,status,error,labels_finite,graph_finite,base_graph_finite,reciprocal_graph_finite,completed_graph_finite,selected_components,isolated_vertices,ARI,ACC,NMI
+duplicate_zero_distance,8,2,2,2.220446049250313e-16,2.2250738585072014e-308,ok,,True,True,True,True,True,1,0,1.0,1.0,1.0
+zero_variance_feature,8,3,2,2.220446049250313e-16,2.2250738585072014e-308,ok,,True,True,True,True,True,1,0,1.0,1.0,1.0
+repeated_duplicate_rows,16,2,2,2.220446049250313e-16,2.2250738585072014e-308,ok,,True,True,True,True,True,2,0,1.0,1.0,1.0
+all_identical_one_cluster,8,4,1,2.220446049250313e-16,2.2250738585072014e-308,ok,,True,True,True,True,True,1,0,1.0,1.0,1.0
+near_machine_spacing_coordinate,8,2,2,2.220446049250313e-16,2.2250738585072014e-308,ok,,True,True,True,True,True,1,0,1.0,1.0,1.0

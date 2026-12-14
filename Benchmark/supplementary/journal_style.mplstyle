@@ -1,0 +1,33 @@
+# Shared publication style. Colors for methods should be assigned explicitly.
+font.family: serif
+font.serif: Times New Roman, Liberation Serif, STIXGeneral, DejaVu Serif
+font.size: 9.5
+axes.labelsize: 10
+axes.titlesize: 10
+axes.titleweight: normal
+xtick.labelsize: 9
+ytick.labelsize: 9
+legend.fontsize: 9
+axes.linewidth: 0.65
+xtick.major.width: 0.6
+ytick.major.width: 0.6
+xtick.major.size: 3
+ytick.major.size: 3
+axes.spines.top: False
+axes.spines.right: False
+axes.edgecolor: 41464D
+axes.labelcolor: 25282D
+xtick.color: 25282D
+ytick.color: 25282D
+text.color: 25282D
+grid.color: E8EBEF
+grid.linewidth: 0.5
+legend.frameon: False
+figure.facecolor: white
+axes.facecolor: white
+savefig.facecolor: white
+savefig.dpi: 600
+pdf.fonttype: 42
+ps.fonttype: 42
+mathtext.fontset: stix
+axes.unicode_minus: True

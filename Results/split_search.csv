@@ -1,0 +1,13 @@
+dataset,variant,ARI,NMI,runtime_sec,leaf_balls,tree_depth,leaf_size_median,reciprocal_components,completed_components,selected_components,graph_mode,isolated_vertices,symmetrization_topology_stable,partition_mode,component_allocation,admissible_cuts,full_split_evals,screened_exhaustive_partition_ARI
+Iris,screened,0.9037675791580496,0.8850620966553382,0.08310055732727051,11,4,11.0,5,2,2,completed_spectral,0,False,componentwise_spectral,"[1, 2]",1920,436,0.9602942046615398
+Iris,exhaustive,0.8680377279943841,0.8464828103876364,0.21493744850158691,15,7,8.0,5,2,2,completed_spectral,0,False,componentwise_spectral,"[1, 2]",2041,2041,0.9602942046615398
+Wine,screened,0.9308728982369983,0.9087631994688335,0.11927056312561035,19,7,2.0,6,1,1,completed_spectral,0,False,global_spectral,[],2460,516,0.9818821135046538
+Wine,exhaustive,0.9133577991086984,0.8920222215557123,0.3885176181793213,20,7,2.5,6,1,1,completed_spectral,0,False,global_spectral,[],2632,2632,0.9818821135046538
+Seeds,screened,0.6896040112267974,0.6695558128880954,0.09202075004577637,9,4,16.0,2,1,1,completed_spectral,0,False,global_spectral,[],2384,396,0.9119649945927693
+Seeds,exhaustive,0.7078478298854817,0.6853777256319675,0.31422853469848633,10,4,16.5,2,1,1,completed_spectral,0,False,global_spectral,[],2664,2664,0.9119649945927693
+zelnik6,screened,1.0,1.0,0.1241297721862793,17,5,12.0,3,1,3,reciprocal_components,0,False,connected_components,[],4025,725,1.0
+zelnik6,exhaustive,1.0,1.0,0.365678071975708,16,5,14.0,3,1,3,reciprocal_components,0,False,connected_components,[],4029,4029,1.0
+3-spiral,screened,1.0,1.0,0.12059187889099121,11,5,19.0,3,1,3,reciprocal_components,0,False,connected_components,[],4533,611,1.0
+3-spiral,exhaustive,1.0,1.0,0.5150914192199707,12,7,17.0,3,1,3,reciprocal_components,0,False,connected_components,[],5742,5742,1.0
+aggregation,screened,0.9782916788545775,0.9754168628584079,0.31850695610046387,14,5,50.5,5,5,5,completed_spectral,0,True,componentwise_spectral,"[1, 2, 2, 1, 1]",15060,1228,0.9940942391583798
+aggregation,exhaustive,0.9726108467067541,0.9714229057034355,1.436547040939331,15,6,55.0,5,5,5,completed_spectral,0,True,componentwise_spectral,"[1, 2, 2, 1, 1]",15660,15660,0.9940942391583798

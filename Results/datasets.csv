@@ -1,0 +1,39 @@
+index,suite,dataset,relative_folder,aliases_or_stem,main_benchmark,input_file,n_samples,n_features,K
+1,Real,BTissue,Real,btissue;breasttissue;breast_tissue,yes,datasets/Real/BreastTissue.mat,106,9,6
+2,Real,Iris,Real,iris,yes,datasets/Real/Iris.mat,150,4,3
+3,Real,Wine,Real,wine,yes,datasets/Real/Wine.mat,178,13,3
+4,Real,Seeds,Real,seeds;seed,yes,datasets/Real/seeds.mat,210,7,3
+5,Real,Glass,Real,glass,yes,datasets/Real/Glass Identification.mat,214,9,6
+6,Real,Thyroid,Real,thyroid;newthyroid;new_thyroid,yes,datasets/Real/new-thyroid.mat,215,5,3
+7,Real,Libras,Real,libras;librasmovement,yes,datasets/Real/movement_libras.mat,360,90,15
+8,Real,WDBC,Real,wdbc;breastcancerwisconsin;wisconsin,yes,datasets/Real/Breast Cancer Wisconsin (Diagnostic).mat,569,30,2
+9,Real,Banknote,Real,banknote;banknoteauthentication,yes,datasets/Real/Banknote Authentication.mat,1372,4,2
+10,Real,Segment,Real,segment;segmentation;imagesegmentation,yes,datasets/Real/Statlog (Image Segmentation).mat,2310,19,7
+11,Real,Rice,Real,rice,yes,datasets/Real/Rice (Cammeo and Osmancik).mat,3810,7,2
+12,Real,PageBlocks,Real,pageblocks;page_blocks;pageblock,yes,datasets/Real/Page Blocks Classification.mat,5473,10,5
+13,Real,Digits,Real,digits;optdigits,yes,datasets/Real/Optical Recognition of Handwritten Digits.mat,5620,64,10
+14,Real,Landsat,Real,landsat;satimage,yes,datasets/Real/Statlog (Landsat Satellite).mat,6435,36,6
+15,Real,Isolet,Real,isolet,yes,datasets/Real/ISOLET.mat,7797,617,26
+16,Real,PenDigits,Real,pendigits;pen_digits,yes,datasets/Real/Pen-Based Recognition of Handwritten Digits.mat,10992,16,10
+17,Real,Bean,Real,bean;drybean;dry_bean,yes,datasets/Real/Dry Bean.mat,13611,16,7
+18,Real,HTRU2,Real,htru2;htru_2,yes,datasets/Real/HTRU2.mat,17898,8,2
+19,Synthetic,zelnik6,Synthetic1,zelnik6,yes,datasets/Synthetic1/zelnik6.arff,238,2,3
+20,Synthetic,zelnik1,Synthetic1,zelnik1,yes,datasets/Synthetic1/zelnik1.arff,299,2,3
+21,Synthetic,blobs,Synthetic1,blobs,yes,datasets/Synthetic1/blobs.arff,300,2,3
+22,Synthetic,zelnik2,Synthetic1,zelnik2,yes,datasets/Synthetic1/zelnik2.arff,303,2,3
+23,Synthetic,3-spiral,Synthetic1,3-spiral,yes,datasets/Synthetic1/3-spiral.arff,312,2,3
+24,Synthetic,db2,Synthetic1,db2,yes,datasets/Synthetic1/db2.txt,315,2,4
+25,Synthetic,jain,Synthetic1,jain,yes,datasets/Synthetic1/jain.arff,373,2,2
+26,Synthetic,zelnik4,Synthetic1,zelnik4,yes,datasets/Synthetic1/zelnik4.arff,622,2,4
+27,Synthetic,target,Synthetic1,target,yes,datasets/Synthetic1/target.arff,770,2,6
+28,Synthetic,aggregation,Synthetic1,aggregation,yes,datasets/Synthetic1/aggregation.arff,788,2,7
+29,Synthetic,chainlink,Synthetic1,chainlink,yes,datasets/Synthetic1/chainlink.arff,1000,3,2
+30,Synthetic,fourty,Synthetic1,fourty,yes,datasets/Synthetic1/fourty.arff,1000,2,40
+31,Synthetic,wingnut,Synthetic1,wingnut,yes,datasets/Synthetic1/wingnut.arff,1016,2,2
+32,Synthetic,N,Synthetic1,N;N_y;ny,yes,datasets/Synthetic1/N.arff,1016,2,4
+33,Synthetic,A,Synthetic1,A,yes,datasets/Synthetic1/A.arff,1735,2,6
+34,Synthetic,complex8,Synthetic1,complex8,yes,datasets/Synthetic1/complex8.arff,2551,2,8
+35,Synthetic,diamond9,Synthetic1,diamond9,yes,datasets/Synthetic1/diamond9.arff,3000,2,9
+36,Synthetic,cure-t2-4k,Synthetic1,cure-t2-4k,yes,datasets/Synthetic1/cure-t2-4k.arff,4200,2,6
+37,Synthetic,banana,Synthetic1,banana,yes,datasets/Synthetic1/banana.csv,4811,2,2
+38,Synthetic,cluto-t8-8k,Synthetic1,cluto-t8-8k,yes,datasets/Synthetic1/cluto-t8-8k.arff,8000,2,8

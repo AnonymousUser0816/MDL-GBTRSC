@@ -2,6 +2,16 @@
 
 Minimum Description Length based Granular-Ball Tree Regularization for Spectral Clustering.
 
+## Framework
+
+<p align="center">
+  <img src="./Framework.png" width="100%" alt="Framework of MDL-GBTRSC">
+</p>
+
+<p align="center">
+  <em>Overview of the MDL-GBTRSC framework.</em>
+</p>
+
 ## Contents
 
 - `MDL-GBTRSC.py`: standalone algorithm.

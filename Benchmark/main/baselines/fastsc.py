@@ -35,25 +35,6 @@ with subfolders:
     Synthetic1
     Real
 
-Default output
---------------
-FastSC_Python_Results/
-    fastsc_trials.csv
-    fastsc_dataset_mean_std.csv
-    fastsc_summary.csv
-    fastsc_failures.csv
-    visualizations_seed0/
-    run_manifest.txt
-
-Useful command-line examples
-----------------------------
-python FastSC_NeurIPS2023_all_datasets_v5_final.py
-
-python FastSC_NeurIPS2023_all_datasets_v5_final.py \
-    --data-root "datasets" \
-    --result-dir "results/fastsc" \
-    --fresh
-
 Dependencies
 ------------
 pip install numpy pandas scipy scikit-learn matplotlib

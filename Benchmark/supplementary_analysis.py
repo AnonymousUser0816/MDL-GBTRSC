@@ -1,4 +1,4 @@
-"""Rebuild revision summaries and figures from saved paired records."""
+
 from __future__ import annotations
 import argparse
 from pathlib import Path

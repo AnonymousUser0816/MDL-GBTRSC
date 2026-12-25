@@ -1,8 +1,4 @@
-"""Reproduce the formal benchmark summaries and statistics from raw trials.
 
-The original observations are not rounded before analysis. Equal repeated values
-are preserved exactly to avoid creating spurious ranks from floating-point means.
-"""
 from __future__ import annotations
 
 import argparse

@@ -1,16 +1,4 @@
 # -*- coding: utf-8 -*-
-"""Reviewer-specific diagnostics for MDL-GBTRSC.
-
-This module is intentionally independent from baseline benchmarking. It runs only
-MDL-GBTRSC and produces the evidence directly requested by the reviewers:
-
-1) graph connectivity on every formal benchmark dataset;
-2) K-1 / K / K+1 sensitivity on all 38 datasets with graph/partition branch statistics;
-3) numerical edge-case validation for duplicate points, zero-variance features,
-   zero distances, and degenerate one-cluster geometry.
-
-All paper figures are single-axis figures. Detailed evidence is kept in CSV tables.
-"""
 from __future__ import annotations
 
 import argparse

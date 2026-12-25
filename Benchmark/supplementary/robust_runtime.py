@@ -1,6 +1,4 @@
-"""Execution-only helpers for the original MDL-GBTRSC supplementary kernels.
-Checkpoints are local, trusted Python objects. Never load checkpoints from an untrusted source.
-"""
+
 from __future__ import annotations
 import functools
 import hashlib

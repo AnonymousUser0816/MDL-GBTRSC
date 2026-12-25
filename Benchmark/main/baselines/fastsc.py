@@ -1,5 +1,5 @@
 """
-FastSC (NeurIPS 2023): standalone benchmark runner
+FastSC (NeurIPS 2023)
 ===================================================
 
 Paper
@@ -10,30 +10,6 @@ NeurIPS 2023.
 Official implementation
 -----------------------
 https://github.com/pmacg/fast-spectral-clustering
-
-Experimental protocol used here
--------------------------------
-- Common feature-wise Min-Max preprocessing.
-- Fixed K is supplied by the benchmark labels.
-- 10-NN unweighted symmetric graph.
-- t_const = 15.
-- Randomized quantitative evaluation:
-      seeds = 0, 1, ..., 19
-  Report mean ± population std (ddof=0) across the 20 runs.
-- Visualization:
-      reuse the exact seed=0 quantitative prediction.
-- The deterministic 10-NN graph/operator is computed once per dataset and
-  reused across seeds; the random FastSC stage is independently run for
-  seeds 0,...,19. Full-run runtime records include graph construction.
-- Checkpoints are written once per dataset using atomic file replacement.
-- No dense-memory guard or code from other baselines is included.
-
-Default dataset root
---------------------
-datasets
-with subfolders:
-    Synthetic1
-    Real
 
 Dependencies
 ------------

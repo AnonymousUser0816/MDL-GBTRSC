@@ -5,60 +5,11 @@ GBSC stochastic benchmark runner
 
 This file is a self-contained benchmark version of the uploaded GBSC code.
 
-Stochastic protocol
--------------------
-- 20 independent runs per dataset with seeds 0,1,...,19.
-- Report dataset-wise mean ± sample standard deviation (ddof=1).
-- Visualization always uses the exact prediction from seed=0.
-- seed=0 is one of the 20 quantitative runs and is NOT rerun for plotting.
-- Each trial controls all stochastic sources in the active GBSC path:
-    1) PCA(random_state=seed) when sklearn selects a randomized PCA solver;
-    2) SpectralClustering(random_state=seed);
-    3) NumPy/Python global RNGs for compatibility with the original code.
-
-Important preservation choices
-------------------------------
-The active algorithmic path is kept consistent with the uploaded implementation:
-- common external feature-wise Min-Max preprocessing;
-- granular-ball generation applies Min-Max again and PCA to two dimensions;
-- density-improvement granular-ball division;
-- radius normalization;
-- granular-ball center = arithmetic mean;
-- granular-ball radius = maximum Euclidean distance to the center;
-- ball-level affinity from the uploaded GBSC implementation;
-- SpectralClustering with affinity='precomputed' and assign_labels='discretize';
-- deta = 0.1 fixed for every dataset;
-- target K is the number of non-noise ground-truth classes;
-- ground-truth noise labels are excluded only from metric computation and K.
-
-No algorithmic "fix" from GranularBallUCISC_fixed.py is introduced here.
-This runner follows the active path in GBSC.py + GranularBallUCI.py rather than
-replacing it with a modified GBSC variant.
-
 Default input structure
 -----------------------
 datasets/
     Synthetic1/*.arff
     Real/*.mat
-
-Outputs
--------
-GBSC_20seed_Results/
-    gbsc_trials.csv
-    gbsc_dataset_mean_std.csv
-    gbsc_summary.csv
-    gbsc_failures.csv
-    run_manifest.txt
-    visualizations_seed0/
-
-Main-table usage
-----------------
-Use gbsc_dataset_mean_std.csv:
-    ARI_mean ± ARI_std
-    ACC_mean ± ACC_std
-    NMI_mean ± NMI_std
-
-Only complete_20=True rows should enter the formal comparison table.
 """
 
 from __future__ import annotations

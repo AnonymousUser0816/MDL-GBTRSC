@@ -1,41 +1,11 @@
 """
-N-DSC (IEEE TKDE 2025) - standalone pure-Python full-dataset runner.
+N-DSC (IEEE TKDE 2025).
 
 Paper:
     Direct Spectral Clustering with New Graph Learning for Better Fitting
 
 Released implementation:
     https://github.com/happyduck-313/R-CDC-and-N-DSC
-
-The released experiment uses:
-    t = 100
-    numIter = 30
-    lambda = logspace(-6, 6, 13)
-
-The authors do not provide a single default lambda. Therefore this standalone
-runner follows the official parameter protocol and evaluates all 13 lambda
-values separately. It NEVER chooses the best lambda using ARI/ACC/NMI.
-
-The implementation follows the released algorithmic path:
-    constructW_PKN
-      -> bundled legacy FINCH / n2hi initialization
-      -> cal_B
-      -> optimize_S_fast
-      -> solve_F
-
-All datasets receive the same feature-wise Min-Max preprocessing used by the
-MDL-GBTRSC comparison protocol.
-
-Default input:
-    datasets\\Synthetic1
-    datasets\\Real
-
-Output:
-    NDSC_Python_Results/
-        ndsc_results.csv
-        ndsc_summary_by_lambda.csv
-        ndsc_failures.csv
-        run_manifest.txt
 
 Dependencies:
     numpy pandas scipy scikit-learn psutil

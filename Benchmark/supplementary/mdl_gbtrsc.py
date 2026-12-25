@@ -1,11 +1,4 @@
-"""
-MDL-GBTRSC: Minimum Description Length based Granular-Ball Tree
-Regularization for Spectral Clustering.
 
-Usage:
-    model = MDLGBTRSC(n_clusters=K)
-    labels = model.fit_predict(X)
-"""
 
 from __future__ import annotations
 import heapq

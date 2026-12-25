@@ -1,9 +1,4 @@
 # -*- coding: utf-8 -*-
-"""Unified paper-style plotting system for MDL-GBTRSC experiments.
-
-The module deliberately contains only presentation logic. It does not alter
-algorithms, metrics, data preprocessing, statistical tests, or experiment paths.
-"""
 from __future__ import annotations
 
 from pathlib import Path

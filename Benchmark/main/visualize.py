@@ -1,34 +1,4 @@
 # -*- coding: utf-8 -*-
-"""Generate seed-0 clustering visualizations on the 20 synthetic datasets.
-
-This script is designed for the MDL-GBTRSC reviewer-complete experiment tree.
-It calls the supplied baseline implementations in
-
-    code/src/main/baselines
-
-and the deterministic MDL-GBTRSC implementation located in the parent project
-folder. Only the Synthetic1 benchmark suite is processed.
-
-Output
-------
-<project_root>/seed0_synthetic_visualizations/
-    MDL-GBTRSC/<dataset>-Ours.pdf, <dataset>-Ours.png
-    STSC-FK/<dataset>-STSC-FK.pdf, <dataset>-STSC-FK.png
-    N-DSC/<dataset>-N-DSC.pdf, <dataset>-N-DSC.png
-    FastSC/<dataset>-FastSC.pdf, <dataset>-FastSC.png
-    SC-kNN/<dataset>-SC-kNN.pdf, <dataset>-SC-kNN.png
-    SC-RBF/<dataset>-SC-RBF.pdf, <dataset>-SC-RBF.png
-    GBCT/<dataset>-GBCT.pdf, <dataset>-GBCT.png
-    MDMSC/<dataset>-MDMSC.pdf, <dataset>-MDMSC.png
-    GBSC/<dataset>-GBSC.pdf, <dataset>-GBSC.png
-    GMM-SC/<dataset>-GMM-SC.pdf, <dataset>-GMM-SC.png
-    seed0_synthetic_visualization_log.csv
-
-The plotting format follows the user-specified visualization function:
-2-D data are drawn directly; data with >=3 features are drawn using the first
-three coordinates; axes/ticks are hidden; PDF and transparent PNG files are
-saved.
-"""
 
 from __future__ import annotations
 

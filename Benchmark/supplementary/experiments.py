@@ -1,6 +1,4 @@
-"""MDL-GBTRSC R2 Robust: all supplementary experiments with resumable variant stages.
-Run beside the original mdl_gbtrsc.py. No data or source is modified.
-"""
+
 from __future__ import annotations
 import argparse, concurrent.futures, hashlib, json, os, platform, subprocess, sys, time, traceback, types
 from pathlib import Path

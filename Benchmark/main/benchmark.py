@@ -1,33 +1,4 @@
 # -*- coding: utf-8 -*-
-"""
-MDL-GBTRSC R5.10.2 formal-38 / reviewer-complete / single-figure experiment runner
-=============================================================
-
-Direct execution (no required command-line arguments):
-    python benchmark.py
-
-Default dataset root:
-    datasets
-
-Default suites:
-    benchmark, ablation, split, k, audit, scaling, runtime, ndsc-sensitivity, visualization, stats
-
-Protocol summary
-----------------
-1) Benchmark the fixed paper protocol of 18 Real + 20 Synthetic datasets (38 total).
-2) MDL-GBTRSC is seed-free and deterministic; clustering quality is evaluated once per dataset.
-3) SC-kNN, SC-RBF, GBCT, MDMSC, GBSC, GMM-SC and FastSC use seeds 0..19 with mean +/- sample std.
-4) STSC-FK and N-DSC use their supplied deterministic protocols. GBCT uses the supplied source with only its fixed KMeans RNG states externalized.
-5) Six-way ablation, screened-vs-exhaustive split search and K-1/K/K+1 diagnostics are retained.
-6) Invariant audit covers every discovered dataset.
-7) Sample scaling reaches n=200,000 at fixed d=10; dimension scaling reaches d=20,000 at fixed n=2,000; joint scaling grows n and d together up to 100,000 x 1,000.
-8) Every Synthetic1 dataset is visualized in its native geometry: 2D as 2D and 3D as 3D; no PCA projection is used for synthetic visualization.
-9) N-DSC 13-point lambda sensitivity runs on the same fixed 38 benchmark datasets.
-10) Friedman/Nemenyi, Wilcoxon-Holm and six Orange-style CD diagrams are generated from complete cases.
-11) Expensive suites use checkpoint files so interrupted runs can continue without recomputing completed work.
-
-The deterministic R5.9 MDL-GBTRSC algorithmic core is unchanged; this version restores the paper benchmark to the fixed 38-dataset protocol while retaining all-Synthetic1 visualization and ultra-scale tests.
-"""
 from __future__ import annotations
 
 import argparse

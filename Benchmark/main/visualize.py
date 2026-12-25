@@ -1,5 +1,4 @@
 # -*- coding: utf-8 -*-
-
 from __future__ import annotations
 
 import importlib.util
@@ -18,11 +17,6 @@ from scipy.optimize import linear_sum_assignment
 from scipy.spatial.distance import pdist, squareform
 from sklearn.metrics import adjusted_rand_score, normalized_mutual_info_score
 from sklearn.preprocessing import LabelEncoder, MinMaxScaler
-
-
-# =============================================================================
-# USER CONFIGURATION
-# =============================================================================
 
 BASELINE_DIR = Path(__file__).resolve().parent / "baselines"
 
@@ -48,11 +42,6 @@ OUTPUT_DIR = Path(__file__).resolve().parents[2] / "results" / "visualization"
 # integer labels map directly to COLOR_LIST_50. Setting True changes only the
 # display colors (not the partition) by matching predicted clusters to GT.
 ALIGN_DISPLAY_COLORS_TO_GROUND_TRUTH = False
-
-
-# ============================================================================
-# BENCHMARK PROTOCOL
-# =============================================================================
 
 SYNTHETIC_ORDER = [
     "zelnik6",
@@ -119,11 +108,6 @@ GBSC_DETA = 0.1
 GMM_M = 250
 GMM_TAU = 0.8
 GMM_S = 15
-
-
-# =============================================================================
-# VISUALIZATION STYLE
-# =============================================================================
 
 COLOR_LIST_50 = [
     "#1f77b4", "#ff7f0e", "#2ca02c", "#d62728", "#9467bd",
@@ -252,12 +236,6 @@ def visualize_save(
     plt.close(fig)
 
     return pdf_path, png_path
-
-
-# =============================================================================
-# DATA LOADING
-# =============================================================================
-
 
 def _decode(v):
     if isinstance(v, (bytes, bytearray)):
@@ -448,12 +426,6 @@ def discover_synthetic_tasks() -> List[Path]:
         raise RuntimeError(f"No manuscript synthetic datasets found in {synthetic_dir}")
     return tasks
 
-
-# =============================================================================
-# MODULE LOADING
-# =============================================================================
-
-
 def load_module(module_name: str, file_path: Path):
     file_path = Path(file_path).resolve()
     if not file_path.is_file():
@@ -502,11 +474,6 @@ def require_baseline_file(name: str) -> Path:
     if not p.is_file():
         raise FileNotFoundError(f"Missing baseline file: {p}")
     return p
-
-
-# =============================================================================
-# METHOD WRAPPERS
-# =============================================================================
 
 Runner = Callable[[np.ndarray, int, int], np.ndarray]
 
@@ -671,12 +638,6 @@ def canonical_figure_stem(dataset: str, method_name: str) -> str:
     suffix = METHOD_FILENAME_SUFFIX[method_name]
     return f"{dataset}-{suffix}"
 
-
-# =============================================================================
-# METRICS / LOGGING
-# =============================================================================
-
-
 def evaluate_seed0(y_true_encoded: np.ndarray, valid_mask: np.ndarray, pred: np.ndarray) -> Dict[str, float]:
     pred = canonicalize_labels(pred)
     yt = y_true_encoded[valid_mask]
@@ -692,12 +653,6 @@ def save_log(rows: List[dict]) -> Path:
     path = OUTPUT_DIR / "seed0_synthetic_visualization_log.csv"
     pd.DataFrame(rows).to_csv(path, index=False, encoding="utf-8-sig")
     return path
-
-
-# =============================================================================
-# MAIN
-# =============================================================================
-
 
 def main() -> None:
     print("=" * 88)

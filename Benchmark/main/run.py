@@ -1,11 +1,4 @@
 # -*- coding: utf-8 -*-
-"""One-click reviewer-complete experiment orchestration for MDL-GBTRSC R5.10.2.
-
-The orchestration is modular by design. Every suite writes to its own directory,
-uses checkpoints, and can be run independently. Paper figures are deliberately
-single-axis and limited to the reviewer-essential evidence; complete numerical
-results remain in CSV tables.
-"""
 from __future__ import annotations
 
 import argparse

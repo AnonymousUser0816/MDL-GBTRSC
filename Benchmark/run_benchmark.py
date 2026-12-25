@@ -1,4 +1,4 @@
-"""Run the benchmark or selected experiments."""
+
 import argparse
 import subprocess
 import sys

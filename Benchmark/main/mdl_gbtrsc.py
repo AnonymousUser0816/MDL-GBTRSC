@@ -1,10 +1,4 @@
-"""
-    Title: Minimum Description Length based Granular-Ball Tree Regularization for Spectral Clustering
 
-    Description: The algorithm grows an MDL granular-ball tree under a reciprocal graph-continuity regularized split criterion. MDL-stable leaf balls then regularize the original sample-level affinity graph through their local structural scales. Reciprocal/completed symmetrizations are retained only for fixed-K topology-aware graph selection and partitioning. No shared-neighbor bridge or cross-leaf support refinement is used.
-    Version: R5.9-review-deterministic-partition
-    Dependencies: numpy, scipy, scikit-learn.
-"""
 
 from __future__ import annotations
 import heapq
